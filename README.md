@@ -1,7 +1,6 @@
 # UEC English Club
 
-Understand · Express · Connect
+Version: v1.0-alpha.5.91 (test build).
 
-Website: https://uecrealenglish.github.io/
-
-Version: v1.0-alpha.5.82
+GitHub Pages: deploy from main branch, root folder.
+Browser and pronunciation validation pending.
